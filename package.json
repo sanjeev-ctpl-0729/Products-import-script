@@ -1,0 +1,17 @@
+{
+  "name": "product-import-script",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sanjeev",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^6.2.1",
+    "csv-stringify": "^6.7.0",
+    "fs-extra": "^11.3.5",
+    "xlsx": "^0.18.5"
+  }
+}
